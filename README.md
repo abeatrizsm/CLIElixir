@@ -1,21 +1,71 @@
-# Agendacli
+# Agendacli – Agenda de Contatos em Elixir
 
-**TODO: Add description**
+> Aplicação CLI desenvolvida em Elixir para gerenciamento de contatos via terminal.
 
-## Installation
+A aplicação permite:
+- adicionar contatos
+- editar contatos
+- remover contatos
+- buscar contatos
+- listar contatos cadastrados
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `agendacli` to your list of dependencies in `mix.exs`:
+---
 
-```elixir
-def deps do
-  [
-    {:agendacli, "~> 0.1.0"}
-  ]
-end
+# Pré-requisitos
+
+Antes de executar o projeto, é necessário ter instalado:
+
+- Elixir
+- Erlang
+- Git
+- VSCode (ou outro editor)
+
+Verifique se o Elixir está instalado:
+
+```bash
+elixir -v
 ```
 
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/agendacli>.
+Verifique se o Mix está instalado:
 
+```bash
+mix -v
+```
+
+---
+
+# Instalação do Projeto
+
+## 1. Clonar o repositório
+
+Abra o terminal e execute:
+
+```bash
+git clone https://github.com/abeatrizsm/CLIElixir
+```
+
+Entre na pasta do projeto:
+
+```bash
+cd agendacli
+```
+
+---
+
+## 2. Instalar dependências
+
+Execute:
+
+```bash
+mix deps.get
+```
+
+---
+
+## 3. Executar o projeto
+
+Inicie a aplicação com:
+
+```bash
+mix run
+```
